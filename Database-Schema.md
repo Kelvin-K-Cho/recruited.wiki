@@ -44,9 +44,9 @@
 | `summary/description` | text | | 
 | `responsibilities` | text | | 
 | `qualification/requirement` | text | | (should also cover education and experience required here)
-| `recruiter_id` | integer | not null, primary key |
-| `company_id` | string | not null, primary key |
-| `type` | string | ["Fulltime, Partime, Contract, Internship, etc"]|
+| `recruiter_id` | integer | not null, foreign key |
+| `company_id` | string | not null, foreign key |
+| `type` | string | ["Full-time, Part-time, Contract, Internship, etc"]|
 | `experience` | string | ["Entry, Mid, Senior"] | 
 | `location` | string | not null | 
 | `salary_estimate` | integer | |
