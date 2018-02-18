@@ -4,6 +4,9 @@
 | `id` | integer | not null, primary key |
 | `username` | string | not null, indexed, unique |
 | `email` | string | not null, indexed, unique |
+| `full_name` | string | not null |
+| `city` | string | not null |
+| `phone_number` | integer | not null |
 | `profile_pic` | image | paperclip gem |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
