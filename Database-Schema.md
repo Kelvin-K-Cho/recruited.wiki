@@ -63,8 +63,8 @@
 | `role/position` | string | not null |
 | `headline/sumary` | text | |
 | `education` | text | |
-| `experience_id` | text | | (we might have to create a table for experience)
-| `project_id` | text | | (we might have to create a table for project)
+| `experience_id` | text | | (create a table for experience)
+| `project_id` | text | | (create a table for project)
 | `skills` | text | | 
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | 
@@ -77,10 +77,24 @@
 | `id` | integer | not null, primary key |
 | `role` | string | not null |
 | `company_id` | string | not null |
+| `resume_id` | integer | not null |
 | `start_time` | datetime | not null |
 | `end_time` | datetime | not null |
+| `description` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+---
+### `projects`
+| column name | data type | details |
+| :--- | :--- | :--- |
+| `id` | integer | not null, primary key |
+| `resume_id` | integer | not null |
+| `title` | string | not null |
+| `start_time` | datetime | not null |
+| `end_time` | datetime | not null |
 | `description` | text | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 ---
