@@ -5,6 +5,8 @@
       "2": {
         id: "2",
         jobseeker_id: "4",
+        github_url: "",
+        linkedin_url: "",
         role: "Software Developer",
         headline: "I am fluent in many coding languages...",
         education: "B.S Computer Science from UC Berkeley",
