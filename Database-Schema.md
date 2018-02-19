@@ -64,6 +64,8 @@
 | `id` | integer | not null, primary key |
 | `jobseeker_id` | integer | not null, foreign key |
 | `role/position` | string | not null |
+| `github_url` | string | |
+| `linkedin_url` | string | |
 | `headline/sumary` | text | |
 | `education` | text | |
 | `experience_id` | text | | (create a table for experience)
