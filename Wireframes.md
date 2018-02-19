@@ -1,5 +1,5 @@
 ## Landing Page
-![Landing Page](https://github.com/Edwardc148/Markups/blob/master/Login%20Form.png)
+![Landing Page](https://github.com/Edwardc148/Markups/blob/master/Landing%20Page.png)
 
 ## Sign Up Page 
 ![Sign Up](https://github.com/Edwardc148/Markups/blob/master/Sign%20Up%20Form.png)
