@@ -81,7 +81,9 @@
   }
 }
 ```
-# Recruiter Show (GET api/recruiters/:recruiter_id/resumes/:id) <-- Im not sure how the url shoud look like
+# Recruiter Show (GET api/recruiters/:recruiter_id/resumes/:id) 
+**Note**: _Im not sure how the url shoud look like. We could make the action calls one resume at a time, then when user click next, we make another action to call the next resume. 
+Or, we can make the action to call all matched resumes when the page first loads, then just render one at a time. Then url will look like this `api/recruiters/:id`_
 ```JavaScript
 {
   job: {
