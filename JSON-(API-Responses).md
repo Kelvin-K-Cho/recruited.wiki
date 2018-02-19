@@ -81,3 +81,58 @@
   }
 }
 ```
+# Recruiter Show (GET api/recruiters/:recruiter_id/resumes/:id) <-- Im not sure how the url shoud look like
+```JavaScript
+{
+  job: {
+    "10": {
+      id: "10",
+      title: "Senior Front-End Engineer",
+      company_id: "2",
+      type: "Full-time",
+      location: "San Francisco, CA",
+      salary_estimate: "120000 - 190000",
+    }
+  },
+  company: {
+    "2": {
+      id: "2",
+      name: "Google",
+      about: "...",
+      website_url: "google.com"
+    }
+  },
+  resume: {
+    "10": {
+      id: "10",
+      jobseeker_id: "4",
+      github_url: "",
+      linkedin_url: "",
+      matched: "",
+      role: "Software Developer",
+      headline: "I am fluent in many coding languages...",
+      education: "B.S Computer Science from UC Berkeley",
+      experience_id: [], //empty
+      project_id: ["7", "8"],
+      skills: "SQL, React, Redux, JavaScript..."
+    }
+  },
+  projects: {
+    "7": {
+      id: "7",
+      title: "Newgle",
+      resume_id: "2",
+      start_time: "May 2010",
+      end_time: "May 2010",
+      description: "School project about ..."
+    },
+    "8": {
+      id: "8",
+      title: "Recruited",
+      resume_id: "2",
+      start_time: "December 2011",
+      end_time: "February 2012",
+      description: "Side project designed for ..."
+  }
+}
+```
