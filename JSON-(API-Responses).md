@@ -53,7 +53,7 @@
 }
 ```
 
-# Job Show
+# Job Show (GET api/jobs/id)
 ```JavaScript
 {
   job: {
