@@ -57,27 +57,23 @@
 ```JavaScript
 {
   job: {
-    "10": {
-      id: "10",
-      title: "Senior Front-End Engineer",
-      company_id: "2",
-      type: "Full-time",
-      location: "San Francisco, CA",
-      salary_estimate: "120000 - 190000",
-      summary: "Looking for a senior full stack engineering to join our team ...",
-      experience: "Senior",
-      responsibilities: "Create UX/UI, Work with a team structure, etc",
-      qualifications: "Bachelor’s degree in Computer Science or equivalent, etc",
-      recruiter_id: "1",
-    }
+    id: "10",
+    title: "Senior Front-End Engineer",
+    company_id: "2",
+    type: "Full-time",
+    location: "San Francisco, CA",
+    salary_estimate: "120000 - 190000",
+    summary: "Looking for a senior full stack engineering to join our team ...",
+    experience: "Senior",
+    responsibilities: "Create UX/UI, Work with a team structure, etc",
+    qualifications: "Bachelor’s degree in Computer Science or equivalent, etc",
+    recruiter_id: "1",
   },
   company: {
-    "2": {
-      id: "2",
-      name: "Google",
-      about: "...",
-      website_url: "google.com"
-    }
+    id: "2",
+    name: "Google",
+    about: "...",
+    website_url: "google.com"
   }
 }
 ```
